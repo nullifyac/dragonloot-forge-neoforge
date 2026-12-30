@@ -1,3 +1,7 @@
+## 1.1.17 (2026-12-31)
+
+- Fixed dragon scales getting trapped under the exit portal or falling into the void when the Ender Dragon dies. They now drop on solid ground beside the portal, including for respawned dragons.
+
 ## 1.1.16 (2026-10-07)
 
 - Fixed the Dragon Trident's held and charging 3D model, including after reloading resource packs.
